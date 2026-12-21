@@ -126,11 +126,11 @@ Carest با معماری تفکیک‌شده و سرویس‌های کانتین
 
 ### پنل مدیریت
 
-![Carest Admin Panel](assets/screenshots/panel_admin.png)
+![Carest Admin Panel](assets/screenshots/admin_panel.png)
 
 ### مدیریت سفارش‌ها
 
-![Carest Orders](assets/screenshots/panel_admin(1).png)
+![Carest Orders](assets/screenshots/panel_admin(2).png)
 
 ---
 
